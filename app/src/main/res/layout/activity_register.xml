@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegisterActivity">
+
+    <TextView
+        android:id="@+id/tv_v_reg_pass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="27dp"
+        android:layout_marginBottom="53dp"
+        android:fontFamily="serif-monospace"
+        android:text="Password"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_error"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_reg_pass"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_email" />
+
+    <TextView
+        android:id="@+id/tv_v_reg_error"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="143dp"
+        android:fontFamily="serif-monospace"
+        android:text="ERROR:"
+        android:textColor="#FF0000"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_reg_create"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_pass" />
+
+    <EditText
+        android:id="@+id/et_v_reg_pass"
+        android:layout_width="0dp"
+        android:layout_height="43dp"
+        android:layout_marginTop="134dp"
+        android:layout_marginEnd="49dp"
+        android:layout_marginBottom="131dp"
+        android:ems="10"
+        android:fontFamily="serif-monospace"
+        android:hint="Password"
+        android:inputType="text"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_v_reg_error"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_reg_pass"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_lname" />
+
+    <TextView
+        android:id="@+id/tv_v_reg_lname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="26dp"
+        android:layout_marginBottom="62dp"
+        android:fontFamily="serif-monospace"
+        android:text="Last Name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_email"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_reg_lname"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_fname" />
+
+    <TextView
+        android:id="@+id/tv_v_reg_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="59dp"
+        android:fontFamily="serif-monospace"
+        android:text="Email"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_pass"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_reg_email"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_lname" />
+
+    <EditText
+        android:id="@+id/et_v_reg_email"
+        android:layout_width="0dp"
+        android:layout_height="43dp"
+        android:layout_marginTop="81dp"
+        android:layout_marginEnd="49dp"
+        android:layout_marginBottom="82dp"
+        android:ems="10"
+        android:fontFamily="serif-monospace"
+        android:hint="Email"
+        android:inputType="text"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/et_v_reg_pass"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_reg_email"
+        app:layout_constraintTop_toTopOf="@+id/et_v_reg_lname" />
+
+    <EditText
+        android:id="@+id/et_v_reg_lname"
+        android:layout_width="0dp"
+        android:layout_height="43dp"
+        android:layout_marginTop="68dp"
+        android:layout_marginEnd="50dp"
+        android:layout_marginBottom="70dp"
+        android:ems="10"
+        android:fontFamily="serif-monospace"
+        android:hint="Last Name"
+        android:inputType="text"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_v_reg_email"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_reg_lname"
+        app:layout_constraintTop_toTopOf="@+id/tv_v_reg_fname" />
+
+    <TextView
+        android:id="@+id/tv_v_reg_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="46dp"
+        android:fontFamily="serif-monospace"
+        android:text="User Register"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_fname"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_reg_fname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="11dp"
+        android:layout_marginBottom="53dp"
+        android:fontFamily="serif-monospace"
+        android:text="First Name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_lname"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_reg_fname"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_title" />
+
+    <EditText
+        android:id="@+id/et_v_reg_fname"
+        android:layout_width="0dp"
+        android:layout_height="43dp"
+        android:layout_marginTop="39dp"
+        android:layout_marginEnd="53dp"
+        android:layout_marginBottom="39dp"
+        android:ems="10"
+        android:fontFamily="serif-monospace"
+        android:hint="First Name"
+        android:inputType="text"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_reg_lname"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_reg_fname"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_title" />
+
+    <Button
+        android:id="@+id/btn_v_reg_create"
+        style="@style/HW04BtnStyle"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="Create"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_reg_back"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_reg_error" />
+
+    <Button
+        android:id="@+id/btn_v_reg_back"
+        style="@style/HW04BtnStyle"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="11dp"
+        android:text="Back"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_v_reg_create"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_reg_create"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
