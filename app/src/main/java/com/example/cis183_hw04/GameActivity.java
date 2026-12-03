@@ -112,10 +112,18 @@ public class GameActivity extends AppCompatActivity {
                 {
                     //Localized Ints for Dice Roll
                     int d1 = rand.nextInt(6) + 1;
-                    //Make a check on the top half, and if 7 - 12 false, one dice boolean
-                    int d2 = rand.nextInt(6) + 1;
-                    CurrentRoll = d1 + d2;
-                    tv_j_dice.setText("Dice 1: " + d1 + "  Dice 2: " + d2 + "\nSum: " + CurrentRoll);
+                    //upperLimit check, and output + dice roll reflects it
+                    if(upperLimitBound())
+                    {
+                        CurrentRoll = d1;
+                        tv_j_dice.setText("Single Die: " + d1 + "\nSum: " + CurrentRoll);
+                    }
+                    else
+                    {
+                        int d2 = rand.nextInt(6) + 1;
+                        CurrentRoll = d1 + d2;
+                        tv_j_dice.setText("Dice 1: " + d1 + "  Dice 2: " + d2 + "\nSum: " + CurrentRoll);
+                    }
                     if(findAvailableMoves(CurrentRoll))
                     {
                         btn_j_roll.setEnabled(false);
@@ -261,6 +269,18 @@ public class GameActivity extends AppCompatActivity {
             }
         }
         return hasMove;
+    }
+    private boolean upperLimitBound()
+    {
+        //Check isFlipped 7 - 12, and return true else false
+        for(int i = 7; i <= 12; i++)
+        {
+            if(!isFlipped[i])
+            {
+                return false;
+            }
+        }
+        return true;
     }
 
 }
