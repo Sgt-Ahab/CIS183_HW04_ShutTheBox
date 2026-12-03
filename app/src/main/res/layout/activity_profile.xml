@@ -7,42 +7,11 @@
     android:layout_height="match_parent"
     tools:context=".ProfileActivity">
 
-    <TextView
-        android:id="@+id/tv_v_prof_error"
-        android:layout_width="380dp"
-        android:layout_height="47dp"
-        android:layout_marginStart="12dp"
-        android:layout_marginTop="340dp"
-        android:fontFamily="serif-monospace"
-        android:text="ERROR"
-        android:textColor="#FF0000"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:visibility="invisible"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <TextView
-        android:id="@+id/tv_v_prof_status"
-        android:layout_width="380dp"
-        android:layout_height="47dp"
-        android:layout_marginStart="12dp"
-        android:layout_marginTop="668dp"
-        android:fontFamily="serif-monospace"
-        android:text="ERROR"
-        android:textColor="#00FF36"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:visibility="invisible"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
     <EditText
         android:id="@+id/et_v_prof_pass"
-        android:layout_width="0dp"
+        android:layout_width="252dp"
         android:layout_height="0dp"
-        android:layout_marginEnd="12dp"
-        android:layout_marginBottom="422dp"
+        android:layout_marginBottom="584dp"
         android:ems="10"
         android:fontFamily="serif-monospace"
         android:hint="Password"
@@ -50,22 +19,22 @@
         android:textSize="24sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/tv_v_prof_pass"
+        app:layout_constraintHorizontal_bias="0.817"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/et_v_prof_lname" />
 
     <TextView
         android:id="@+id/tv_v_prof_pass"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginEnd="22dp"
-        android:layout_marginBottom="157dp"
+        android:layout_marginBottom="181dp"
         android:fontFamily="serif-monospace"
         android:text="Password"
         android:textSize="20sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toTopOf="@+id/btn_v_prof_delete"
-        app:layout_constraintEnd_toStartOf="@+id/et_v_prof_pass"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_prof_error"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.051"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_prof_lname" />
 
@@ -74,21 +43,23 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
-        android:layout_marginBottom="65dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="59dp"
         android:fontFamily="serif-monospace"
         android:text="Last Name"
         android:textSize="20sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toTopOf="@+id/tv_v_prof_pass"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_prof_lname"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_prof_fname" />
 
     <EditText
         android:id="@+id/et_v_prof_lname"
-        android:layout_width="263dp"
+        android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_marginEnd="12dp"
-        android:layout_marginBottom="44dp"
+        android:layout_marginBottom="19dp"
         android:ems="10"
         android:fontFamily="serif-monospace"
         android:hint="Last Name"
@@ -96,15 +67,15 @@
         android:textSize="24sp"
         app:layout_constraintBottom_toTopOf="@+id/et_v_prof_pass"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_prof_lname"
         app:layout_constraintTop_toBottomOf="@+id/et_v_prof_fname" />
 
     <TextView
         android:id="@+id/tv_v_prof_fname"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="4dp"
-        android:layout_marginTop="101dp"
-        android:layout_marginEnd="10dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="14dp"
         android:layout_marginBottom="66dp"
         android:fontFamily="serif-monospace"
         android:text="First Name"
@@ -113,14 +84,14 @@
         app:layout_constraintBottom_toTopOf="@+id/tv_v_prof_lname"
         app:layout_constraintEnd_toStartOf="@+id/et_v_prof_fname"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_prof_title" />
 
     <EditText
         android:id="@+id/et_v_prof_fname"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_marginTop="92dp"
-        android:layout_marginEnd="12dp"
+        android:layout_marginEnd="16dp"
         android:layout_marginBottom="44dp"
         android:ems="10"
         android:fontFamily="serif-monospace"
@@ -134,56 +105,88 @@
 
     <TextView
         android:id="@+id/tv_v_prof_title"
-        android:layout_width="380dp"
-        android:layout_height="47dp"
-        android:layout_marginStart="16dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="15dp"
         android:layout_marginTop="16dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="38dp"
         android:fontFamily="serif-monospace"
         android:text="Welcome:"
         android:textSize="24sp"
         android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_prof_fname"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
         android:id="@+id/btn_v_prof_delete"
         style="@style/HW04BtnStyle"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_width="193dp"
+        android:layout_height="73dp"
         android:layout_marginStart="16dp"
-        android:layout_marginEnd="32dp"
-        android:layout_marginBottom="38dp"
+        android:layout_marginBottom="48dp"
         android:text="Delete"
         android:textStyle="bold"
         app:layout_constraintBottom_toTopOf="@+id/btn_v_prof_back"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_prof_update"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btn_v_prof_back"
+        style="@style/HW04BtnStyle"
+        android:layout_width="213dp"
+        android:layout_height="97dp"
+        android:layout_marginBottom="108dp"
+        android:text="Back"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_prof_status"
+        android:layout_width="380dp"
+        android:layout_height="47dp"
+        android:layout_marginBottom="36dp"
+        android:fontFamily="serif-monospace"
+        android:text="ERROR"
+        android:textColor="#00FF36"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.483"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_prof_error"
+        android:layout_width="380dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="371dp"
+        android:fontFamily="serif-monospace"
+        android:text="ERROR"
+        android:textColor="#FF0000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_prof_pass" />
 
     <Button
         android:id="@+id/btn_v_prof_update"
         style="@style/HW04BtnStyle"
-        android:layout_width="0dp"
+        android:layout_width="172dp"
         android:layout_height="80dp"
-        android:layout_marginTop="68dp"
-        android:layout_marginEnd="19dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="44dp"
         android:text="Update"
         android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_prof_delete"
-        app:layout_constraintTop_toBottomOf="@+id/tv_v_prof_error" />
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_prof_back"
+        app:layout_constraintEnd_toEndOf="parent" />
 
-    <Button
-        android:id="@+id/btn_v_prof_back"
-        style="@style/HW04BtnStyle"
-        android:layout_width="246dp"
-        android:layout_height="0dp"
-        android:layout_marginBottom="72dp"
-        android:text="Back"
-        android:textSize="48sp"
-        android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_prof_delete" />
 </androidx.constraintlayout.widget.ConstraintLayout>
