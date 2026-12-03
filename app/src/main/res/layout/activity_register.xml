@@ -51,7 +51,7 @@
         android:ems="10"
         android:fontFamily="serif-monospace"
         android:hint="Password"
-        android:inputType="text"
+        android:inputType="text|textPassword"
         android:textSize="24sp"
         app:layout_constraintBottom_toBottomOf="@+id/tv_v_reg_error"
         app:layout_constraintEnd_toEndOf="parent"

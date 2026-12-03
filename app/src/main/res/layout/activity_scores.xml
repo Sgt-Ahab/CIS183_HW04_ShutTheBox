@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ScoresActivity">
+
+    <TextView
+        android:id="@+id/tv_v_filt_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="serif-monospace"
+        android:text="Filter Search"
+        android:textSize="32sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_v_filt_bestScore"
+        style="@style/HW04BtnStyle"
+        android:layout_width="138dp"
+        android:layout_height="81dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="80dp"
+        android:text="Best Scores"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_v_filt_underTen"
+        style="@style/HW04BtnStyle"
+        android:layout_width="138dp"
+        android:layout_height="81dp"
+        android:layout_marginStart="39dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="52dp"
+        android:text="Under 10"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_filt_bestScore"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_filt_title" />
+
+    <Button
+        android:id="@+id/btn_v_filt_search"
+        style="@style/HW04BtnStyle"
+        android:layout_width="145dp"
+        android:layout_height="82dp"
+        android:layout_marginStart="11dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="Search Player"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/et_v_filt_email"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_filt_underTen" />
+
+    <Button
+        android:id="@+id/btn_v_filt_back"
+        style="@style/HW04BtnStyle"
+        android:layout_width="184dp"
+        android:layout_height="55dp"
+        android:layout_marginBottom="4dp"
+        android:text="Back"
+        android:textSize="32sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/et_v_filt_email"
+        android:layout_width="223dp"
+        android:layout_height="62dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:ems="10"
+        android:fontFamily="serif-monospace"
+        android:hint="Email"
+        android:inputType="text"
+        android:textSize="28sp"
+        app:layout_constraintBottom_toTopOf="@+id/lv_v_filt_scores"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_filt_bestScore"
+        app:layout_constraintVertical_bias="0.039" />
+
+    <ListView
+        android:id="@+id/lv_v_filt_scores"
+        android:layout_width="411dp"
+        android:layout_height="345dp"
+        android:layout_marginTop="41dp"
+        android:textFilterEnabled="false"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_filt_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_filt_search" />
+</androidx.constraintlayout.widget.ConstraintLayout>
